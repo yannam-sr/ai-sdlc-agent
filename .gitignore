@@ -152,7 +152,7 @@ venv.bak/
 .ropeproject
 
 # mkdocs documentation
-/site
+# /site  # Commented out - we want to track our site folder for the HTML website
 
 # mypy
 .mypy_cache/
